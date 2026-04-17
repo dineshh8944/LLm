@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pymysql==1.1.1
+cryptography==42.0.8          # required by pymysql for MySQL 8+ auth
+python-dotenv==1.0.1
+pydantic==2.10.4
+langgraph>=0.2.60
+langchain-groq>=0.2.2
+langchain-core>=0.3.33
+groq>=0.12.0
